@@ -10,7 +10,7 @@ export default function AdminSidebar() {
   const activeTab = useAdminStore((state) => state.activeTab);
   const setActiveTab = useAdminStore((state) => state.setActiveTab);
   return (
-    <aside className="flex min-h-screen ">
+    <aside className="flex min-h-screen " aria-label="navigation">
       <div
         className={`
           fixed inset-y-0 left-0 z-50 w-64 transform bg-card border-r transition-transform duration-200 ease-in-out

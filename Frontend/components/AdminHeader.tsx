@@ -14,6 +14,7 @@ export default function AdminHeader() {
             variant="ghost"
             size="sm"
             className="lg:hidden"
+            aria-label="open sidebar"
             onClick={() => setSidebarOpen()}
           >
             <Menu className="h-5 w-5" />
